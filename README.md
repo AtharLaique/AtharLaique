@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Athar Laique 👋</h1>
+<h1 align="center">Hi, I'm Athar Laique</h1>
 <h3 align="center">Senior Frontend Engineer · React, TypeScript & Next.js · AI-Assisted Development</h3>
 
 <p align="center">
@@ -9,26 +9,25 @@
 
 ---
 
-### 🚀 About me
+### About me
 
 - I've been building for the web for **7 years**, with **5+ years in React and TypeScript**, across SaaS, e-commerce and e-learning.
 - I'm currently a **Senior Frontend Engineer at [360Training](https://www.360training.com)**, building a compliance e-learning platform used by **1M+ learners**.
 - I like **micro-frontends, design systems** and frontend data layers, plus keeping apps fast and well tested.
 - I use **Claude and GitHub Copilot** day to day to ship faster without lowering code quality.
-- 🌍 I'm open to **remote roles and relocation**.
 
-### 🏆 Highlights
+### Highlights
 
 | | |
 |---|---|
-| 🧩 **Micro-frontends** | Built a Module Federation system with a shared Storybook design system that unified 3 apps and **cut code by 25%** |
-| 🤖 **AI-assisted delivery** | Brought Claude and Copilot into the team's workflow, which **doubled feature delivery** and **cut bug reports by 15%+** |
-| ⚡ **Modernization** | Refactored a React platform with hooks, list virtualization and React Query, **cutting bugs by 20%** and making it **1.5x faster** |
-| 👥 **Leadership** | Led a team of **5 developers**: sprint planning, code reviews and release quality |
-| 📺 **0 → 1** | Built the frontend of an OTT platform from scratch as its **sole engineer**, growing to **10,000+ subscribers** |
-| ✅ **Quality** | Kept **90%+ test coverage** with Vitest and React Testing Library, enforced in CI |
+| **Micro-frontends** | Built a Module Federation system with a shared Storybook design system that unified 3 apps and **cut code by 25%** |
+| **AI-assisted delivery** | Brought Claude and Copilot into the team's workflow, which **doubled feature delivery** and **cut bug reports by 15%+** |
+| **Modernization** | Refactored a React platform with hooks, list virtualization and React Query, **cutting bugs by 20%** and making it **1.5x faster** |
+| **Leadership** | Led a team of **5 developers**: sprint planning, code reviews and release quality |
+| **0 → 1** | Built the frontend of an OTT platform from scratch as its **sole engineer**, growing to **10,000+ subscribers** |
+| **Quality** | Kept **90%+ test coverage** with Vitest and React Testing Library, enforced in CI |
 
-### 🛠️ Tech stack
+### Tech stack
 
 **Frontend**<br>
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
